@@ -24,7 +24,7 @@ public class Main {
                     System.out.println("You got a " + die1 + " and " +die2+ " which equals to "+ sumDie +". This is a natural, YOU WIN!");
                     break;
                 } else if (sumDie == 12 || sumDie == 2 || sumDie == 3) {
-                    System.out.println("You got a "+die1 +" and " +die2 + "which equals to " +sumDie+ ". This means YOU CRAPPED OUT (Lost)!!");
+                    System.out.println("You got a "+die1 +" and " +die2 + " which equals to " +sumDie+ ". This means YOU CRAPPED OUT (Lost)!!");
                     break;
                 } else{
                         System.out.println("you got a "+ die1 + " and "+die2 +" which equals to "+ sumDie + " which is a point, game not over yet");}
